@@ -5829,7 +5829,7 @@ public class AIGear {
             Precursor precursor = new Precursor(spectrum.precursor_rt,spectrum.isolation_mz,new int[]{2});
             Spectrum spec = new Spectrum(precursor,
                     spectrum.mz_values.stream().mapToDouble(Double::doubleValue).toArray(),
-                    spectrum.intensities.stream().mapToDouble(Double::doubleValue).toArray());
+                    spectrum.intensities.stream().mapToDouble(Double::doubleValue).toArray(), 2);
             index2spectra.put(spectrum.index,spec);
         }
         double ccs_cutoff = 0.05;

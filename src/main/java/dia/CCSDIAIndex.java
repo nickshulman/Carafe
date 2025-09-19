@@ -62,7 +62,7 @@ public class CCSDIAIndex {
         Precursor precursor = new Precursor(scan.precursor_rt,scan.isolation_mz,new int[]{2});
         Spectrum spectrum = new Spectrum(precursor,
                 convertToDoubleArray(scan.mz_values),
-                convertToDoubleArray(scan.intensities));
+                convertToDoubleArray(scan.intensities), 2);
         this.scan2spectrum.put(scan.index,spectrum);
     }
 

@@ -263,7 +263,7 @@ public final class CModification {
                     ptm_names.add(line[column2index.get("mod_name")]);
                 }
 
-            } catch (IOException e) {
+            } catch (Exception e) {
                 e.printStackTrace();
             }
         }

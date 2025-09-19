@@ -46,7 +46,7 @@ public class DIAIndex {
 
     private void add_spectrum(IScan scan){
         Precursor precursor = new Precursor(scan.getRt(),scan.getPrecursor().getMzTarget(),new int[]{2});
-        Spectrum spectrum = new Spectrum(precursor,scan.getSpectrum().getMZs(),scan.getSpectrum().getIntensities());
+        Spectrum spectrum = new Spectrum(precursor,scan.getSpectrum().getMZs(),scan.getSpectrum().getIntensities(), 2);
         this.scan2spectrum.put(scan.getNum(),spectrum);
     }
 
